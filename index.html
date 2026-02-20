@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Yadav Work Tool</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        td { border: 1px solid black; padding: 10px; }
+        .gray { background-color: #f2f2f2; font-weight: bold; width: 30%; }
+        button { background-color: #007bff; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px; }
+        @media print { .no-print { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Data Entry Tool</h2>
+        <p class="no-print">Yeh aapka ready table hai. Ise PDF save karein.</p>
+        
+        <table>
+            <tr><td class="gray">Section</td><td>English</td></tr>
+            <tr><td class="gray">Language</td><td>English</td></tr>
+            <tr><td class="gray">Question No</td><td>121</td></tr>
+            <tr><td class="gray">Question</td><td>Under the weather (Meaning)</td></tr>
+            <tr><td class="gray">Correct Option</td><td>C</td></tr>
+            <tr><td class="gray">Solution</td><td>Not feeling well</td></tr>
+        </table>
+
+        <button class="no-print" onclick="window.print()">Download PDF</button>
+    </div>
+</body>
+</html>
